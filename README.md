@@ -9,35 +9,29 @@
 </a>
 
 <table>
-  <tr><th colspan="2" align="left">つくったもの</th></tr>
   <tr>
-    <td nowrap><b><a href="https://lounge.kawayama.app/">空港ラウンジマップ</a></b></td>
-    <td width="700">手持ちのカードで入れるラウンジを、3Dマップで探せる</td>
+    <td width="50%" valign="top">
+      <a href="https://lounge.kawayama.app/"><img src="images/lounge.jpg" width="100%" alt="羽田空港のラウンジの場所を3Dで示した地図"></a><br>
+      <b><a href="https://lounge.kawayama.app/">空港ラウンジマップ</a></b><br>
+      手持ちのカードで入れるラウンジを、3Dマップで探せる
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nakamaware/snampo"><img src="images/snampo.jpg" width="100%" alt="目的地までの地図と、探す場所の写真が出ているスマホの画面"></a><br>
+      <b><a href="https://github.com/nakamaware/snampo">スナんぽ</a></b><br>
+      写真と同じ場所を、街を歩いて探すゲーム
+    </td>
   </tr>
   <tr>
-    <td nowrap><b><a href="https://github.com/nakamaware/snampo">スナんぽ</a></b></td>
-    <td width="700">写真と同じ場所を、街を歩いて探すゲーム</td>
-  </tr>
-  <tr>
-    <td nowrap><b><a href="https://dopamine-gacha.vercel.app/">ドパガチャ</a></b></td>
-    <td width="700">「ドーパミンが出る行為」を引くガチャ</td>
-  </tr>
-  <tr>
-    <td nowrap><b><a href="https://github.com/kusshi94/GenieSlack">GenieSlack</a></b></td>
-    <td width="700">Slackの会話を要約してチームのwikiに残すアプリ。技育CAMPで企業賞</td>
-  </tr>
-  <tr><th colspan="2" align="left">研究</th></tr>
-  <tr>
-    <td nowrap><b><a href="https://yinminnpapa.com/files/RAID_2025_Camera_Ready.pdf">RAID 2025</a></b></td>
-    <td width="700">LockBit 3.0 の恐喝の流れと、摘発への反応の長期分析</td>
-  </tr>
-  <tr>
-    <td nowrap><b><a href="https://yinminnpapa.com/files/202407_DSC_SNS_Fraud_short.pdf">IEEE DSC 2024</a></b></td>
-    <td width="700">SNS上の闇バイトの調査 (筆頭著者)</td>
-  </tr>
-  <tr>
-    <td nowrap><b><a href="https://ipsj.ixsq.nii.ac.jp/records/228749">CSS2023 奨励賞</a></b></td>
-    <td width="700">詐欺や犯罪へ誘うSNS投稿の類型化</td>
+    <td width="50%" valign="top">
+      <a href="https://dopamine-gacha.vercel.app/"><img src="images/dopagacha.jpg" width="100%" alt="ガチャを引く画面と、「近所を探検する」のカードが出た画面"></a><br>
+      <b><a href="https://dopamine-gacha.vercel.app/">ドパガチャ</a></b><br>
+      「ドーパミンが出る行為」を引くガチャ
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kusshi94/GenieSlack"><img src="images/genieslack.jpg" width="100%" alt="魔法のランプのロゴと「情報のストックを、もっと手軽に」の文字"></a><br>
+      <b><a href="https://github.com/kusshi94/GenieSlack">GenieSlack</a></b><br>
+      Slackの会話を要約してチームのwikiに残すアプリ。技育CAMPで企業賞
+    </td>
   </tr>
 </table>
 
